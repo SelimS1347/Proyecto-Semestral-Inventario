@@ -1,0 +1,46 @@
+# dependencies
+node_modules
+.venv-pptx
+
+# BD local (se recrea con bun dev)
+database.sqlite
+database.sqlite-shm
+database.sqlite-wal
+
+# editor
+.idea
+.DS_Store
+
+# scripts locales de desarrollo (no van al repo)
+scripts/
+
+# temporales office
+~$*
+docs/informe_final.docx
+docs/*.pptx
+docs/imagenes/*.json
+docs/imagenes/*.html
+docs/imagenes/*.txt
+docs/video-temp/
+
+# output
+out
+dist
+*.tgz
+coverage
+*.lcov
+logs
+_.log
+report.[0-9]_.[0-9]_.[0-9]_.[0-9]_.json
+
+# env
+.env
+.env.development.local
+.env.test.local
+.env.production.local
+.env.local
+
+# caches
+.eslintcache
+.cache
+*.tsbuildinfo
